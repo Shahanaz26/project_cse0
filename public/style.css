@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color:#F4F4F4;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+.Registration-container{
+    background-color:rgb(240, 240, 233);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgb(221, 210, 210);
+    width: 300px;
+}
+.Registration-container h2{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+
+}
+.form-fields{
+    margin-bottom: 15px;
+}
+.form-fields label{
+    font-size: 17px;
+    margin-bottom: 5px;
+    display: block;
+}
+.form-fields input{
+width: 100%;
+padding: 8px;
+font-size: 15px;
+font-size: 13px;
+
+border: 1px solid #ccc;
+border-radius: 5px;
+}
+.form-fields input:focus{
+outline: none;
+border-color: aqua;
+}
+.Submit-btn{
+    width:100%;
+    padding: 5px;
+    background-color: darkcyan;
+    color: aliceblue;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+
+}
+.Submit-btn:hover{
+    background-color: aqua;
+}
+.form-fields a{
+    margin-top: 10px;
+    text-align: center;
+    display: block;
+    font-size: 13px;
+    text-decoration: none;
+}
